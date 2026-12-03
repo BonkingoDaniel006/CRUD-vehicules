@@ -3,16 +3,15 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * GestionStock
- */
+
+
 public class GestionStock {
 
     private final Map<String, Vehicule> stock = new HashMap<>();
 
     public boolean ajouterVehicule(String immatriculation, String marque, Double prix, boolean enRevision) {
         if (stock.containsKey(immatriculation)) {
-            return false; // retourne false si un vehicule a cette immatriculation
+            return false; // retourne false si un vehicule a cette immatrculation
         }
         Vehicule vehicule = new Vehicule(immatriculation, marque, prix, null);
         stock.put(immatriculation, vehicule);
